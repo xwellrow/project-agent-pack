@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "head -n 18 STATE.md 2>/dev/null; echo '--- last commits:'; git log -5 --format='%as %s' 2>/dev/null; echo '--- If a commit is newer than STATE.md, or review-by has passed, say so and check before relying on it.'"
+          }
+        ]
+      }
+    ]
+  }
+}
